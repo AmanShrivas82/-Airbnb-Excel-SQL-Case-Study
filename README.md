@@ -88,7 +88,8 @@ Used Microsoft Excel for data preparation and cleaning before performing SQL ana
 ## 📁 Project Files
 
 - `Airbnb_case_study.sql` – https://github.com/AmanShrivas82/-Airbnb-Excel-SQL-Case-Study/blob/main/Airbnb_case_study.sql.
-- `README.md` – Project documentation.
+-  Cleaned_Airbnb_project_data_excel-  https://github.com/AmanShrivas82/-Airbnb-Excel-SQL-Case-Study/blob/main/Cleaned_Airbnb_Project_data_excel.csv
+-   `README.md` – Project documentation.
 
 ## 📈 Key Learning Outcomes
 
